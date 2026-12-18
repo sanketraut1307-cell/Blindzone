@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BLINDZONE</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Phaser renders the game canvas inside this container -->
+  <div id="game-container"></div>
+
+  <!-- Dark edge vignette for atmosphere -->
+  <div id="vignette"></div>
+
+  <!-- HUD (HTML overlay on top of the canvas) -->
+  <header id="hud">
+    <div class="hud-title">BLIND<span>ZONE</span></div>
+    <div class="hud-player">
+      <span class="hud-dot"></span>
+      <span class="hud-label">P1</span>
+      <span class="hud-tag">YOU</span>
+    </div>
+  </header>
+
+  <div id="hint">WASD TO MOVE &nbsp;·&nbsp; MOUSE TO AIM</div>
+
+  <!-- Phaser 3 (free, loaded from a CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.80.1/dist/phaser.min.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
